@@ -1,0 +1,248 @@
+/* *{border: 1px solid black} */
+
+body{
+	--deep-magenta: #ff08e8;
+	--black: #0a0a0a;
+	--yelloish-green: #87e910;
+	--dark-blue: #131397;
+	margin: 0;
+	padding: 0;
+	background-color: var(--dark-blue);
+	overflow-x: hidden;
+}
+
+body::-webkit-scrollbar {
+   display: none;
+}
+
+
+/* Navigation Bar */
+.menutab {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 55px;
+	background: none;
+	display: flex;
+	align-items: center;
+	transition: top 0.5s;
+	z-index: 1000;
+}
+.menutab a {
+	font-family: varietta-variable, sans-serif;
+	font-variation-settings: "CBOT" 100, "CTOP" 100, "wdth" 50, "wght" 900;
+	font-size: 2.6rem;
+	color: var(--deep-magenta);
+	text-decoration: none;
+}
+.menutab a::selection{
+	color: var(--yelloish-green);
+}
+.menutab a:hover {
+	color: var(--yelloish-green);
+	text-shadow: var(--yelloish-green) 0 0 4px;
+	font-variation-settings: "CBOT" 100, "CTOP" 100, "wdth" 120, "wght" 900;	
+}
+#navbar a:nth-child(1){
+	margin-left: 7px;
+	margin-right: auto;
+}
+#navbar a:nth-child(2) {
+  	margin-right: 15px;
+}
+#navbar a:nth-child(3) {
+	margin-right: 7px;
+}
+
+
+
+/* Home Page */
+.pixel{				/*cai cuc pixel tim tim i */
+	position: absolute; 
+	z-index: 10;
+	cursor: move;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	size: 30%;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+}
+
+.pixel-description {
+    text-align: center;
+    color: var(--deep-magenta);
+    font-family: varietta-variable, sans-serif;
+	font-variation-settings: "CBOT" 100, "CTOP" 100, "wdth" 110, "wght" 800;
+	font-size: 1.1em;
+	text-shadow: 0 0 4px var(--deep-magenta);
+    opacity: 1;
+    transition: opacity 0.3s ease;
+	transform: translateY(2550%);
+}
+.pixel-description::selection{
+	color: var(--yelloish-green);
+	text-shadow: 0 0 4px var(--yelloish-green);
+}
+
+.draggable:hover + .pixel-description {
+    opacity: 0;
+    pointer-events: none;
+}
+
+
+/* Home page Background */
+.canvas{
+	position: absolute;
+	margin:0;
+	padding:0;
+	top:0;
+	z-index: -1;
+}
+
+
+
+/*Index of Critiques Page*/
+
+.about{  /*introduction to the critique*/
+	width: 55%;
+	/* position: relative; */
+	/* margin-top: 20vh; */
+	padding-left: 200px;
+	padding-top: 30vh;
+	padding-bottom: 10vh;
+}
+
+.about p{
+	color: var(--deep-magenta);
+	font-family: varietta-variable, sans-serif;
+	font-variation-settings: "CBOT" 50, "CTOP" 50, "wdth" 110, "wght" 500;
+	font-size: 2.8vh;
+    line-height: 3.7vh;
+}
+.about p::selection{
+	color: var(--yelloish-green);
+}
+.about p a{
+	color: var(--deep-magenta);
+	font-family: varietta-variable, sans-serif;
+	font-variation-settings: "CBOT" 50, "CTOP" 50, "wdth" 110, "wght" 500;
+	font-size: 2.8vh;
+	text-decoration: none;
+}
+.about p a:hover{
+	text-shadow: 0 0 2px var(--deep-magenta);
+}
+.about h1{
+	color: var(--deep-magenta);
+	font-family: varietta-variable, sans-serif;
+	font-variation-settings: "CBOT" 100, "CTOP" 100, "wdth" 110, "wght" 900;
+	font-size: 5.7rem;
+}
+
+
+
+th::selection{
+	color: var(--yelloish-green);
+}
+td::selection{
+	color: var(--yelloish-green);
+}
+/* td{
+	border-style: dashed;
+} */
+
+
+.index{ /*chapters of critique*/
+	position: absolute;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	top: 12vh;
+	left: auto;
+	right: 200px;
+	margin: 0;
+	padding: 0;
+}
+table {
+	--font-index: 1.2rem;
+	--padding-table: 5px;
+	border-collapse: collapse; 
+	/* width: 30%; */
+	/* padding: 10vh; */
+}
+
+
+th {
+	padding-bottom: 10px;
+	text-align: center;
+	font-family: varietta-variable, sans-serif;
+	font-variation-settings: "CBOT" 0, "CTOP" 0, "wdth" 100, "wght" 700;
+	font-size: 1.5rem;
+	color: var(--deep-magenta);
+	border: none;
+}
+
+tr{
+	border-bottom: 0.8px solid var(--deep-magenta);
+}
+
+td a{
+	color: var(--deep-magenta);
+	padding: var(--padding-table);
+	text-align: center;
+	font-family: varietta-variable, sans-serif;
+	font-variation-settings: "CBOT" 0, "CTOP" 0, "wdth" 100, "wght" 400;
+	font-size: var(--font-index);
+	text-decoration: none;
+	display: block;
+}
+td a:hover{
+	color: var(--yelloish-green);
+	font-variation-settings: "CBOT" 100, "CTOP" 100, "wdth" 150, "wght" 600;
+}
+
+
+
+
+video{
+	/* position: relative; */
+	margin-left: 80vh;
+	width: 700px;
+}
+
+
+/* source */
+.credit{
+    background-image: linear-gradient(to top, var(--deep-magenta), var(--dark-blue));
+	/* position: absolute; */
+	bottom: 0;
+	padding-left: 75vh;
+	width: 100%;
+	height: 50vh;
+}
+.credit p{
+    font-family: varietta-variable, sans-serif;
+    font-variation-settings: "CBOT" 50, "CTOP" 50, "wdth" 50, "wght" 900;
+    font-size: 1.2rem;
+	color: var(--dark-blue);
+	margin-block-start: 0;
+	margin-block-end: 0;
+	padding-top: 6cm;
+}
+
+
+
+/* Index Page Background */
+
+
+
+
+
+
+
+

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Critique On Shadowbook</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<link rel="icon" type="image/x-icon" href="favicon.png">
+	<link rel="stylesheet" href="https://use.typekit.net/txk2tub.css">
+	<script src="https://cdn.jsdelivr.net/npm/interactjs/dist/interact.min.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/p5@1.11.10/lib/p5.min.js"></script>
+	<script src="homebg.js"></script>
+	<script src="quadtree.js"></script>
+	<script src="index.js"></script>
+</head>
+
+<style>
+		body {
+			background-color: #131397;
+			overflow-y: hidden;
+		}
+		</style>
+
+<body>
+	
+	<div class="menutab" id="navbar"> 
+		<a href="index.html">NHP</a>
+		<a href="critique.html">Critique</a>
+	</div>
+
+	<script>
+	let lastScrollTop = 0;
+	const navbar = document.getElementById('navbar');
+	window.addEventListener('scroll', function() {
+		let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+		if (scrollTop > lastScrollTop) {
+			// Scrolling down
+			navbar.style.top = '-60px'; // Hide navbar (adjust height as needed)
+		} else {
+			// Scrolling up
+			navbar.style.top = '0';
+		}
+		lastScrollTop = scrollTop <= 0 ? 0 : scrollTop;
+	}, false);
+	</script>
+
+	
+	<div class="pixel">
+		<img src="favicon.png" alt="Background Image" title="double-click to be 'atomized'" class="draggable" id="draggable" draggable="true">
+	</div>
+	<div class="pixel-description">drag to be <em>atomized</em></div>
+	
+
+	<script>
+		document.querySelector('.draggable').addEventListener('mouseover', function() {
+			const description = document.querySelector('.pixel-description');
+			description.style.display = 'none';
+		});
+	</script>
+
+
+</body>
+</html>
